@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- saved from url=(0103)file:///C:/Users/Thirupathirao%20Salla/OneDrive/Desktop/class_notes_js/phonebook_assignment_output.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook assignment</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 5px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    margin: 5px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h1>📞 Phonebook</h1>
+    <form id="contactform">
+        <input type="text" id="name" placeholder="Name" required="" minlength="5">
+        <input type="text" id="phone" placeholder="Enter Phone Nember" required="">
+        <button type="submit">Save</button>
+    </form>
+    <h1>Contacts List</h1>
+    <ul id="contactsList"><li>Leanne Graham- 1-770-736-8031 x56442-1
+          <button id="deletebtn">Delete</button></li><li>Ervin Howell- 010-692-6593 x09125-2
+          <button id="deletebtn">Delete</button></li><li>Clementine Bauch- 1-463-123-4447-3
+          <button id="deletebtn">Delete</button></li><li>Patricia Lebsack- 493-170-9623 x156-4
+          <button id="deletebtn">Delete</button></li><li>Chelsey Dietrich- (254)954-1289-5
+          <button id="deletebtn">Delete</button></li><li>Mrs. Dennis Schulist- 1-477-935-8478 x6430-6
+          <button id="deletebtn">Delete</button></li><li>Kurtis Weissnat- 210.067.6132-7
+          <button id="deletebtn">Delete</button></li><li>Nicholas Runolfsdottir V- 586.493.6943 x140-8
+          <button id="deletebtn">Delete</button></li><li>Glenna Reichert- (775)976-6794 x41206-9
+          <button id="deletebtn">Delete</button></li><li>Clementina DuBuque- 024-648-3804-10
+          <button id="deletebtn">Delete</button></li></ul>
+    <ul id="localcontactList"></ul>
+    </div>
+  <script src="./phonebook_assignment_output_files/script.js">
+    </script>
+
+</body></html>
